@@ -2,7 +2,7 @@
 
 ## Funcionamiento
 
-Al abrir `index.html`, el archivo `assets/js/app.js` inicia un menú interactivo usando `prompt`, `alert` y `console.log`.
+Al abrir `index.html`, el archivo `app.js` inicia un menú interactivo usando `prompt`, `alert` y `console.log`.
 
 Las opciones disponibles son:
 
